@@ -1,5 +1,12 @@
 #  Travel Planner – Cost & Route Optimization Platform
 
+## How a route is scored
+
+In cheapest mode, each leg contributes its fare plus the configured per-leg penalty. With an illustrative penalty of ₹50, two ₹100 legs score ₹300, while one ₹220 leg scores ₹270. The planner selects the lower score and reports the underlying fare separately. [Route implementation](app/app.py)
+
+The project documentation references [harrym14/Travel-Planner](https://github.com/harrym14/Travel-Planner).
+
+
 A full-stack travel planning web application that helps users find the **most cost-effective, fastest, or balanced routes** between Indian cities using **graph algorithms**, real transport data, and interactive map visualization.
 
 🔗 **Live Demo:** https://trawelplanner.netlify.app/  
